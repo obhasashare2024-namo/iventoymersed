@@ -569,3 +569,10 @@ chmod +x iventoymersed
 - **貢獻代碼**：熱烈歡迎 Pull Request！
 
 *感謝每一位探索無盤與虛擬化邊界的開源同行者！*
+
+---
+
+## Contributors & Acknowledgments
+
+- **[obhasashare2024-namo](https://github.com/obhasashare2024-namo)** — Project Lead & Maintainer
+- **Google Gemini & Anthropic Claude** — AI Engineering Collaborators (`Co-authored-by: Gemini`, `Co-authored-by: Claude`)
